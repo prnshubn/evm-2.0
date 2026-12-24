@@ -28,21 +28,25 @@ const char* PHONENO;
 String Event_Name = "Temp_logs";
 String Event_Name_Vote = "Vote_Count";
 
-String Key = " "; //your key
+// Credentials live in secrets.h (not committed). Copy secrets.example.h to
+// secrets.h and fill in your own values.
+#include "secrets.h"
 
-// Replace with your unique IFTTT URL resource
+String Key = IFTTT_KEY;
+
+// IFTTT Webhooks URL resource
 String resource = "/trigger/" + Event_Name + "/with/key/" + Key;
 String resourceVote = "/trigger/" + Event_Name_Vote + "/with/key/" + Key;
 
 // Maker Webhooks IFTTT
 const char* server = "maker.ifttt.com";
 
-// Replace with your SSID and Password
-const char* ssid     = " ";
-const char* password = " ";
+// Wi-Fi credentials
+const char* ssid     = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
-//Google Sheet
-String GOOGLE_SCRIPT_ID = " ";
+// Google Apps Script deployment ID for the voter-verification sheet
+String GOOGLE_SCRIPT_ID = GOOGLE_SCRIPT_DEPLOYMENT_ID;
 
 Adafruit_Fingerprint finger = Adafruit_Fingerprint(&Serial2);
 

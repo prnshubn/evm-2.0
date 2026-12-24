@@ -1,0 +1,28 @@
+# Secrets and personal data
+secrets.h
+.env
+voters.json
+*service-account*.json
+credentials*.json
+
+# Voter face images and vote records (personal data)
+face_recognition/images/*
+face_recognition/records/*
+!face_recognition/images/.gitkeep
+!face_recognition/records/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Arduino build output
+build/
+*.elf
+*.bin

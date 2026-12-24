@@ -15,19 +15,23 @@ const char* NAME;
 const char* ID;
 
 
+// Credentials live in secrets.h (not committed). Copy secrets.example.h to
+// secrets.h and fill in your own values.
+#include "secrets.h"
+
 String Event_Name = "Fingerprint";
 
-String Key = "devI06PaoTpgrF5rpVkSMF6yGU9KF4_ZPigzqtZG2js";
+String Key = IFTTT_KEY;
 
-// Replace with your unique IFTTT URL resource
+// IFTTT Webhooks URL resource
 String resource = "/trigger/" + Event_Name + "/with/key/" + Key;
 
 // Maker Webhooks IFTTT
 const char* server = "maker.ifttt.com";
 
-// Replace with your SSID and Password
-const char* ssid     = "Banerjee's (2.4GHz)";
-const char* password = "abc123xyz";
+// Wi-Fi credentials
+const char* ssid     = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 Adafruit_Fingerprint finger = Adafruit_Fingerprint(&Serial2);
 

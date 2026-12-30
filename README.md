@@ -81,7 +81,7 @@ This is an academic prototype, not a production voting system. Votes and logs pa
 
 Sayan Sengupta · Sarthak Mukherjee · Priyanshu Bandyopadhyay · Nirmalya Maity · Anusree Mukherjee
 
-Guide: Prof. Jayjeet Sarkar, Dept. of AEIE, Academy of Technology.
+Guide: Prof. Dr. Jayjeet Sarkar, Dept. of AEIE, Academy of Technology.
 
 ## License
 
